@@ -1,5 +1,1 @@
-function greet(name) {
-  return `Hello, ${name}!`;
-}
-
-document.getElementById("greeting").textContent = greet("Fahiz");
+/* No client-side behavior required for this accessibility page. */

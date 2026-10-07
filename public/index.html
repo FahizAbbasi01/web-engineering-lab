@@ -3,12 +3,261 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web Engineering Lab</title>
+  <title>Web Engineering Lab — Office Hours & Feedback</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <h1 id="greeting"></h1>
 
-  <script src="script.js"></script>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <h1>Web Engineering Lab</h1>
+
+    <nav aria-label="Primary">
+      <ul>
+        <li>
+          <a href="#office-hours" aria-current="location">
+            Office Hours
+          </a>
+        </li>
+
+        <li>
+          <a href="#location">
+            Location
+          </a>
+        </li>
+
+        <li>
+          <a href="#feedback">
+            Feedback
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section id="office-hours" aria-labelledby="oh-heading">
+      <h2 id="oh-heading">Office Hours</h2>
+
+      <table>
+        <caption>Weekly office hours schedule</caption>
+
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Time</th>
+            <th scope="col">Location</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>
+              <time datetime="10:00">10:00–11:00</time>
+            </td>
+            <td>Room 101</td>
+          </tr>
+
+          <tr>
+            <td>Wednesday</td>
+            <td>
+              <time datetime="14:00">14:00–15:30</time>
+            </td>
+            <td>Room 101</td>
+          </tr>
+
+          <tr>
+            <td>Friday</td>
+            <td>
+              <time datetime="09:00">09:00–10:00</time>
+            </td>
+            <td>Online (Teams)</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <svg
+      class="divider"
+      aria-hidden="true"
+      width="100%"
+      height="24"
+      viewBox="0 0 400 24"
+      focusable="false"
+    >
+      <line
+        x1="0"
+        y1="12"
+        x2="400"
+        y2="12"
+        stroke="currentColor"
+        stroke-width="2"
+      />
+
+      <circle
+        cx="200"
+        cy="12"
+        r="4"
+        fill="currentColor"
+      />
+    </svg>
+
+    <section id="location" aria-labelledby="location-heading">
+      <h2 id="location-heading">Campus Location</h2>
+
+      <figure>
+        <svg
+          role="img"
+          width="64"
+          height="64"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <title>Location pin marking the campus office</title>
+
+          <path
+            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"
+            fill="currentColor"
+          />
+
+          <circle
+            cx="12"
+            cy="9"
+            r="2.5"
+            fill="#fff"
+          />
+        </svg>
+
+        <figcaption>
+          Campus office — Building A, Room 101
+        </figcaption>
+      </figure>
+    </section>
+
+    <svg
+      class="divider"
+      aria-hidden="true"
+      width="100%"
+      height="24"
+      viewBox="0 0 400 24"
+      focusable="false"
+    >
+      <line
+        x1="0"
+        y1="12"
+        x2="400"
+        y2="12"
+        stroke="currentColor"
+        stroke-width="2"
+      />
+
+      <circle
+        cx="200"
+        cy="12"
+        r="4"
+        fill="currentColor"
+      />
+    </svg>
+
+    <section id="feedback" aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">Feedback</h2>
+
+      <form action="#" method="post">
+
+        <div class="form-row">
+          <label for="name">Name</label>
+
+          <input
+            id="name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email</label>
+
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            aria-describedby="email-hint"
+          >
+
+          <p id="email-hint" class="hint">
+            We’ll only use this address to reply to your feedback.
+          </p>
+        </div>
+
+        <fieldset>
+          <legend>Topic</legend>
+
+          <label class="radio-label">
+            <input
+              type="radio"
+              name="topic"
+              value="course"
+              required
+            >
+            Course content
+          </label>
+
+          <label class="radio-label">
+            <input
+              type="radio"
+              name="topic"
+              value="lab"
+            >
+            Lab exercises
+          </label>
+
+          <label class="radio-label">
+            <input
+              type="radio"
+              name="topic"
+              value="other"
+            >
+            Other
+          </label>
+        </fieldset>
+
+        <div class="form-row">
+          <label for="message">Message</label>
+
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit">
+          Submit feedback
+        </button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <address>
+      Web Engineering Lab<br>
+      Building A, Room 101<br>
+      <a href="mailto:lab@example.edu">
+        lab@example.edu
+      </a>
+    </address>
+  </footer>
+
 </body>
 </html>
