@@ -12,3 +12,13 @@
   errors), tested Select/Cancel with mouse and with Enter/Space, checked View Source
   shows only `<div id="root"></div>`, and ran Lighthouse Accessibility (100).
 - Rejected: storing the booked count in state; it is derived from `booked.length`.
+
+## Lab 7
+- Generated: an AI assistant (Claude) scaffolded the Next.js app and typed in the
+  lab's code for the layout, pages, `lib/`, `BookButton` and the Server Action.
+- Reviewed: confirmed the heading and the table rows are in the page source, read the
+  error from using `useState` in a Server Component (it says to add `"use client"`)
+  and removed the test lines, and checked that `npm run build` + `npm start` showed
+  an empty list before `revalidatePath` and the new message at once after it.
+- Rejected: keeping the template's `cacheComponents` / `partialPrefetching`
+  options; the lab asks for an empty `next.config.ts`.
