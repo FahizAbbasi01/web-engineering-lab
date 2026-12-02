@@ -1,0 +1,414 @@
+:root {
+  --bg: #f6f3ee;
+  --ink: #1a1a1a;
+  --accent: #0b5f4b;
+  --accent-hover: #084536;
+  --surface: #ffffff;
+  --border: #c9c2b8;
+  --focus: #0b5f4b;
+  --hint: #444;
+}
+
+/* Box-sizing reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Margin reset */
+body,
+h1,
+h2,
+p,
+figure {
+  margin: 0;
+}
+
+body {
+  font-family: "Segoe UI", Georgia, serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--ink);
+
+  background:
+    radial-gradient(
+      ellipse at top left,
+      #e8efe9 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at bottom right,
+      #efe8df 0%,
+      transparent 45%
+    ),
+    var(--bg);
+
+  text-align: left;
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+
+  width: 1px;
+  height: 1px;
+
+  overflow: hidden;
+  z-index: 1000;
+
+  padding: 0.75rem 1.25rem;
+
+  background: var(--accent);
+  color: #fff;
+
+  font-weight: 600;
+  text-decoration: none;
+
+  border-radius: 4px;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  left: 1rem;
+  top: 1rem;
+
+  width: auto;
+  height: auto;
+
+  overflow: visible;
+}
+
+/* Keyboard focus */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible),
+input:focus:not(:focus-visible),
+textarea:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Header */
+header {
+  padding: 1.5rem 1.25rem 1rem;
+
+  border-bottom: 1px solid var(--border);
+
+  background:
+    color-mix(
+      in srgb,
+      var(--surface) 85%,
+      transparent
+    );
+}
+
+header h1 {
+  margin: 0 0 0.75rem;
+
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+
+  color: var(--accent);
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 0.75rem 1.25rem;
+
+  list-style: none;
+
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: var(--ink);
+
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+nav a[aria-current="location"] {
+  font-weight: 700;
+
+  color: var(--accent);
+
+  text-decoration-thickness: 2px;
+}
+
+/* Main content */
+main {
+  max-inline-size: 60rem;
+
+  margin-inline: auto;
+
+  padding-block: 1rem;
+}
+
+section + section {
+  margin-top: 0.5rem;
+}
+
+/* Headings */
+h2 {
+  margin: 0 0 1rem;
+
+  font-size: 1.4rem;
+
+  color: var(--accent);
+}
+
+/* Divider */
+.divider {
+  display: block;
+
+  margin: 2rem 0;
+
+  color: var(--border);
+}
+
+/* Table */
+table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  background: var(--surface);
+}
+
+caption {
+  caption-side: top;
+
+  text-align: left;
+
+  font-weight: 600;
+
+  margin-bottom: 0.5rem;
+
+  padding: 0.25rem 0;
+}
+
+th,
+td {
+  border: 1px solid var(--border);
+
+  padding: 0.65rem 0.85rem;
+
+  text-align: left;
+}
+
+thead th {
+  background: #e4ebe7;
+
+  font-weight: 700;
+}
+
+/* Figure */
+figure {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-start;
+
+  gap: 0.75rem;
+
+  color: var(--accent);
+}
+
+figcaption {
+  color: var(--ink);
+
+  font-size: 0.95rem;
+}
+
+/* Form */
+form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 1.25rem;
+}
+
+.form-row {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 0.35rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+.hint {
+  margin: 0;
+
+  font-size: 0.9rem;
+
+  color: var(--hint);
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+
+  padding: 0.6rem 0.75rem;
+
+  border: 1px solid var(--border);
+
+  border-radius: 4px;
+
+  font: inherit;
+
+  background: var(--surface);
+}
+
+fieldset {
+  margin: 0;
+
+  padding: 0.85rem 1rem 1rem;
+
+  border: 1px solid var(--border);
+
+  border-radius: 4px;
+
+  background: var(--surface);
+}
+
+legend {
+  font-weight: 700;
+
+  padding: 0 0.35rem;
+}
+
+.radio-label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.5rem;
+
+  font-weight: 400;
+
+  margin-top: 0.5rem;
+}
+
+/* Submit button */
+button[type="submit"] {
+  align-self: flex-start;
+
+  padding: 0.65rem 1.25rem;
+
+  font: inherit;
+  font-weight: 600;
+
+  color: #fff;
+
+  background: var(--accent);
+
+  border: 2px solid var(--accent);
+
+  border-radius: 4px;
+
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background: var(--accent-hover);
+
+  border-color: var(--accent-hover);
+}
+
+/* Footer */
+footer {
+  padding: 1.5rem 1.25rem 2rem;
+
+  border-top: 1px solid var(--border);
+
+  background:
+    color-mix(
+      in srgb,
+      var(--surface) 85%,
+      transparent
+    );
+}
+
+address {
+  font-style: normal;
+
+  max-width: 42rem;
+
+  margin: 0 auto;
+}
+
+address a {
+  color: var(--accent);
+}
+/* ---- Additions for Labs 6–7 (React / Next.js) ---- */
+
+/* Plain buttons, e.g. Select / Cancel in the table */
+button {
+  font: inherit;
+  padding: 0.35rem 0.9rem;
+  border: 2px solid var(--accent);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e4ebe7;
+}
+
+/* A booked row */
+tr.selected {
+  background: #d7eadf;
+}
+
+tr.selected th,
+tr.selected td {
+  font-weight: 600;
+}
+
+/* Helpers used by the components */
+.span-all {
+  grid-column: 1 / -1;
+}
+
+.text-muted {
+  color: var(--hint);
+}
+
+#status {
+  margin-top: 0.75rem;
+}
+
+/* Header title as plain text (Next.js layout uses <strong>) */
+header > strong {
+  display: block;
+  margin-bottom: 0.75rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: var(--accent);
+}
+
+main {
+  padding-inline: 1.25rem;
+}
+
+main ul {
+  padding-left: 1.25rem;
+}
